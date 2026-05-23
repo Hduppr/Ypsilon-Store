@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ypsilon Store - Moda Masculina &amp; Camisas de Futebol</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/estilo.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { dark: '#111111', darker: '#0a0a0a', gray: '#222222', accent: '#D4AF37', accent2: '#2a2416' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>body { box-sizing: border-box; }</style>
+ </head>
+ <body class="h-full bg-brand-dark text-white overflow-auto">
+  <!-- Header -->
+  <header id="header" class="fixed top-0 left-0 w-full z-50 bg-brand-darker/95 backdrop-blur-md border-b border-white/5">
+   <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
+    <a href="#inicio" class="text-2xl font-bold tracking-tight"> <span class="text-brand-accent"><img  src="./images/imagem_2026-05-23_182446624-removebg-preview.png" class="Logo" alt=""></span> </a>
+    <div class="hidden md:flex items-center gap-8">
+     <a href="#inicio" class="nav-link text-sm font-medium text-white/80 hover:text-white">Início</a> <a href="#sobre" class="nav-link text-sm font-medium text-white/80 hover:text-white">Sobre Nós</a> <a href="#produtos" class="nav-link text-sm font-medium text-white/80 hover:text-white">Produtos</a> <a href="#diferenciais" class="nav-link text-sm font-medium text-white/80 hover:text-white">Diferenciais</a> <a href="#contato" class="nav-link text-sm font-medium text-white/80 hover:text-white">Contato</a>
+    </div><a href="#contato" class="hidden md:inline-flex items-center gap-2 bg-brand-accent text-white px-5 py-2.5 rounded-full text-sm font-semibold btn-glow"> Comprar Agora </a> <button id="mobile-menu-btn" class="md:hidden text-white"> <i data-lucide="menu" class="w-6 h-6"></i> </button>
+   </nav><!-- Mobile Menu -->
+   <div id="mobile-menu" class="hidden md:hidden bg-brand-darker border-t border-white/5 px-4 py-4 space-y-3">
+    <a href="#inicio" class="block text-sm text-white/80 hover:text-white py-2">Início</a> <a href="#sobre" class="block text-sm text-white/80 hover:text-white py-2">Sobre Nós</a> <a href="#produtos" class="block text-sm text-white/80 hover:text-white py-2">Produtos</a> <a href="#diferenciais" class="block text-sm text-white/80 hover:text-white py-2">Diferenciais</a> <a href="#contato" class="block text-sm text-white/80 hover:text-white py-2">Contato</a> <a href="#contato" class="block bg-brand-accent text-white px-5 py-2.5 rounded-full text-sm font-semibold text-center">Comprar Agora</a>
+   </div>
+  </header>
+  <main class="w-full">
+   <!-- Hero Section -->
+   <section id="inicio" class="hero-gradient min-h-[600px] flex items-center pt-20 md:pt-24 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+     <div class="absolute top-20 right-10 w-72 h-72 bg-brand-accent rounded-full blur-[120px]"></div>
+     <div class="absolute bottom-10 left-10 w-96 h-96 bg-brand-accent2 rounded-full blur-[150px]"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 relative z-10 w-full">
+     <div class="max-w-3xl">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4 fade-in">Ypsilon Store</p>
+      <h1 id="hero-title" class="text-4xl sm:text-5xl md:text-7xl font-black leading-tight mb-6 fade-in stagger-1">Seu estilo começa aqui.</h1>
+      <p id="hero-subtitle" class="text-lg md:text-xl text-white/70 max-w-2xl mb-10 fade-in stagger-2">Moda masculina e as melhores camisas de futebol nacionais e internacionais em um só lugar.</p>
+      <div class="flex flex-wrap gap-4 fade-in stagger-3">
+       <a href="#produtos" class="bg-brand-accent text-white px-8 py-4 rounded-full font-semibold btn-glow inline-flex items-center gap-2"> Ver Coleção <i data-lucide="arrow-right" class="w-5 h-5"></i> </a> <a href="#sobre" class="border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/5 transition-all inline-flex items-center gap-2"> Saiba Mais </a>
+      </div>
+     </div>
+    </div>
+   </section><!-- Sobre -->
+   <section id="sobre" class="py-20 md:py-32 bg-brand-gray">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+       <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Quem Somos</p>
+       <h2 class="text-3xl md:text-5xl font-bold mb-6">Sobre a Ypsilon Store</h2>
+       <p id="about-text" class="text-white/70 text-lg leading-relaxed mb-6">A Ypsilon Store é referência em moda masculina moderna e camisas de futebol premium. Trabalhamos com produtos de alta qualidade, oferecendo uma ampla variedade de modelos nacionais e internacionais. Nosso compromisso é com a satisfação total do cliente, entregando estilo, conforto e autenticidade em cada peça.</p>
+       <div class="flex gap-8">
+        <div>
+         <p class="text-3xl font-bold text-brand-accent">500+</p>
+         <p class="text-white/50 text-sm">Produtos</p>
+        </div>
+        <div>
+         <p class="text-3xl font-bold text-brand-accent">2k+</p>
+         <p class="text-white/50 text-sm">Clientes</p>
+        </div>
+        <div>
+         <p class="text-3xl font-bold text-brand-accent">5★</p>
+         <p class="text-white/50 text-sm">Avaliação</p>
+        </div>
+       </div>
+      </div>
+      <div id="ImgSobre" class="bg-gradient-to-br from-brand-accent/20 to-brand-accent2/20 rounded-3xl h-80 flex items-center justify-center border border-white/5">
+      </div>
+     </div>
+    </div>
+   </section><!-- Produtos -->
+   <section id="produtos" class="py-20 md:py-32 bg-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Nossos Produtos</p>
+      <h2 class="text-3xl md:text-5xl font-bold">Categorias em Destaque</h2>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1 -->
+      <div class="card-hover bg-brand-gray rounded-2xl overflow-hidden border border-white/5">
+       <div class="h-48 bg-gradient-to-br from-green-900/40 to-green-600/20 flex items-center justify-center">
+        <span class="text-6xl">⚽</span>
+       </div>
+       <div class="p-6">
+        <h3 class="text-lg font-bold mb-2">Camisas de Futebol</h3>
+        <p class="text-white/50 text-sm mb-4">Clubes nacionais e internacionais com qualidade premium.</p><a href="#contato" class="text-brand-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all"> Ver mais <i data-lucide="arrow-right" class="w-4 h-4"></i> </a>
+       </div>
+      </div><!-- Card 2 -->
+      <div class="card-hover bg-brand-gray rounded-2xl overflow-hidden border border-white/5">
+       <div class="h-48 bg-gradient-to-br from-blue-900/40 to-blue-600/20 flex items-center justify-center">
+        <span class="text-6xl">👔</span>
+       </div>
+       <div class="p-6">
+        <h3 class="text-lg font-bold mb-2">Moda Masculina Casual</h3>
+        <p class="text-white/50 text-sm mb-4">Peças modernas para o dia a dia com estilo e conforto.</p><a href="#contato" class="text-brand-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all"> Ver mais <i data-lucide="arrow-right" class="w-4 h-4"></i> </a>
+       </div>
+      </div><!-- Card 3 -->
+      <div class="card-hover bg-brand-gray rounded-2xl overflow-hidden border border-white/5">
+       <div class="h-48 bg-gradient-to-br from-purple-900/40 to-purple-600/20 flex items-center justify-center">
+        <span class="text-6xl">🏋️</span>
+       </div>
+       <div class="p-6">
+        <h3 class="text-lg font-bold mb-2">Roupas Esportivas</h3>
+        <p class="text-white/50 text-sm mb-4">Performance e estilo para treinos e atividades físicas.</p><a href="#contato" class="text-brand-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all"> Ver mais <i data-lucide="arrow-right" class="w-4 h-4"></i> </a>
+       </div>
+      </div><!-- Card 4 -->
+      <div class="card-hover bg-brand-gray rounded-2xl overflow-hidden border border-white/5">
+       <div class="h-48 bg-gradient-to-br from-amber-900/40 to-amber-600/20 flex items-center justify-center">
+        <span class="text-6xl">🆕</span>
+       </div>
+       <div class="p-6">
+        <h3 class="text-lg font-bold mb-2">Lançamentos</h3>
+        <p class="text-white/50 text-sm mb-4">As novidades mais quentes do mundo da moda masculina.</p><a href="#contato" class="text-brand-accent text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all"> Ver mais <i data-lucide="arrow-right" class="w-4 h-4"></i> </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Diferenciais -->
+   <section id="diferenciais" class="py-20 md:py-32 bg-brand-gray">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Por Que Nos Escolher</p>
+      <h2 class="text-3xl md:text-5xl font-bold">Nossos Diferenciais</h2>
+     </div>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      <div class="text-center p-6 rounded-2xl bg-brand-dark/50 border border-white/5">
+       <div class="w-14 h-14 bg-brand-accent/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="award" class="w-7 h-7 text-brand-accent"></i>
+       </div>
+       <h3 class="font-semibold mb-1">Qualidade Premium</h3>
+       <p class="text-white/40 text-xs">Produtos selecionados</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-brand-dark/50 border border-white/5">
+       <div class="w-14 h-14 bg-brand-accent/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="layers" class="w-7 h-7 text-brand-accent"></i>
+       </div>
+       <h3 class="font-semibold mb-1">Grande Variedade</h3>
+       <p class="text-white/40 text-xs">Centenas de modelos</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-brand-dark/50 border border-white/5">
+       <div class="w-14 h-14 bg-brand-accent/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="trending-up" class="w-7 h-7 text-brand-accent"></i>
+       </div>
+       <h3 class="font-semibold mb-1">Produtos Modernos</h3>
+       <p class="text-white/40 text-xs">Sempre atualizado</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-brand-dark/50 border border-white/5">
+       <div class="w-14 h-14 bg-brand-accent/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="zap" class="w-7 h-7 text-brand-accent"></i>
+       </div>
+       <h3 class="font-semibold mb-1">Atendimento Rápido</h3>
+       <p class="text-white/40 text-xs">Resposta imediata</p>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-brand-dark/50 border border-white/5">
+       <div class="w-14 h-14 bg-brand-accent/10 rounded-xl flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="shield-check" class="w-7 h-7 text-brand-accent"></i>
+       </div>
+       <h3 class="font-semibold mb-1">Compra Segura</h3>
+       <p class="text-white/40 text-xs">100% protegido</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Galeria -->
+   <section id="galeria" class="py-20 md:py-32 bg-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Galeria</p>
+      <h2 class="text-3xl md:text-5xl font-bold">Nossos Produtos em Destaque</h2>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div  class="ImagemProduto gallery-item rounded-2xl h-48 md:h-56 bg-gradient-to-br from-green-800/30 to-green-600/10 border border-white/5 flex items-center justify-center cursor-pointer">
+        <img src="./images/Bonés.png" alt="">
+      </div>
+      <div class="ImagemProduto gallery-item rounded-2xl h-48 md:h-56 bg-gradient-to-br from-red-800/30 to-red-600/10 border border-white/5 flex items-center justify-center cursor-pointer">
+       <img src="./images/CamisaTime.png" alt="">
+      </div>
+      <div class="ImagemProduto gallery-item rounded-2xl h-48 md:h-56 bg-gradient-to-br from-blue-800/30 to-blue-600/10 border border-white/5 flex items-center justify-center cursor-pointer">
+       <img src="./images/calças.jpg" alt="">
+      </div>
+      <div class="ImagemProduto gallery-item rounded-2xl h-48 md:h-56 bg-gradient-to-br from-yellow-800/30 to-yellow-600/10 border border-white/5 flex items-center justify-center cursor-pointer">
+       <img src="./images/Kit.jpg" alt="">
+      </div>    
+     </div>
+    </div>
+   </section><!-- Depoimentos -->
+   <section id="depoimentos" class="py-20 md:py-32 bg-brand-gray">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Depoimentos</p>
+      <h2 class="text-3xl md:text-5xl font-bold">O Que Nossos Clientes Dizem</h2>
+     </div>
+     <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-brand-dark/50 rounded-2xl p-8 border border-white/5">
+       <div class="flex gap-1 mb-4">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+       <p class="text-white/70 mb-6 italic">"Excelente qualidade e entrega rápida. Superou minhas expectativas!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center"><span class="text-brand-accent font-bold text-sm">RL</span>
+        </div>
+        <div>
+         <p class="font-semibold text-sm">Rafael Lima</p>
+         <p class="text-white/40 text-xs">Cliente Ypsilon Store</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-brand-dark/50 rounded-2xl p-8 border border-white/5">
+       <div class="flex gap-1 mb-4">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+       <p class="text-white/70 mb-6 italic">"Camisas lindas e ótimo atendimento. Já comprei várias vezes!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center"><span class="text-brand-accent font-bold text-sm">MS</span>
+        </div>
+        <div>
+         <p class="font-semibold text-sm">Marcos Santos</p>
+         <p class="text-white/40 text-xs">Cliente Ypsilon Store</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-brand-dark/50 rounded-2xl p-8 border border-white/5">
+       <div class="flex gap-1 mb-4">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+       <p class="text-white/70 mb-6 italic">"Minha loja favorita para moda masculina. Produtos incríveis!"</p>
+       <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center"><span class="text-brand-accent font-bold text-sm">PA</span>
+        </div>
+        <div>
+         <p class="font-semibold text-sm">Pedro Alves</p>
+         <p class="text-white/40 text-xs">Cliente Ypsilon Store</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Localização -->
+   <section id="localizacao" class="py-20 md:py-32 bg-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+       <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Localização</p>
+       <h2 class="text-3xl md:text-5xl font-bold mb-6">Onde Estamos</h2>
+       <div class="flex items-start gap-4 mb-6">
+        <i data-lucide="map-pin" class="w-6 h-6 text-brand-accent flex-shrink-0 mt-1"></i>
+        <div>
+         <p class="text-white/80">Rua Aleixo Bezerra, 209 - Centro</p>
+         <p class="text-white/80">Sumé - PB, CEP 58540-000</p>
+        </div>
+       </div>
+       <p class="text-white/60 leading-relaxed">Venha nos visitar! Nossa loja física conta com todo o catálogo disponível para você experimentar e escolher as melhores peças com a ajuda dos nossos consultores.</p>
+      </div>
+      <div id="imgLoja"  class="bg-brand-gray rounded-2xl h-72 flex items-center justify-center border border-white/5">
+
+      </div>
+     </div>
+    </div>
+   </section><!-- Contato -->
+   <section id="contato" class="py-20 md:py-32 bg-brand-gray">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16">
+      <p class="text-brand-accent font-semibold text-sm uppercase tracking-widest mb-4">Contato</p>
+      <h2 class="text-3xl md:text-5xl font-bold">Fale Conosco</h2>
+     </div>
+     <div class="grid md:grid-cols-2 gap-12">
+      <div class="space-y-6">
+       <a href="#" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-green-600 hover:bg-green-700 transition-colors p-5 rounded-2xl"> <i data-lucide="message-circle" class="w-8 h-8"></i>
+        <div>
+         <p class="font-bold">Falar no WhatsApp</p>
+         <p id="whatsapp-display" class="text-white/80 text-sm">(XX) XXXXX-XXXX</p>
+        </div></a>
+       <div class="space-y-4">
+        <div class="flex items-center gap-4"><i data-lucide="phone" class="w-5 h-5 text-brand-accent"></i><span class="text-white/70">(XX) XXXXX-XXXX</span>
+        </div>
+        <div class="flex items-center gap-4"><i data-lucide="mail" class="w-5 h-5 text-brand-accent"></i><span class="text-white/70">contato@ypsilonstore.com</span>
+        </div>
+        <div class="flex items-center gap-4"><i data-lucide="clock" class="w-5 h-5 text-brand-accent"></i><span class="text-white/70">Seg-Sáb: 9h às 18h</span>
+        </div>
+       </div>
+      </div>
+      <form id="contact-form" class="space-y-4">
+       <div>
+        <label for="name" class="block text-sm font-medium text-white/70 mb-1">Nome</label> <input type="text" id="name" placeholder="Seu nome" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:border-brand-accent transition-colors">
+       </div>
+       <div>
+        <label for="email" class="block text-sm font-medium text-white/70 mb-1">E-mail</label> <input type="email" id="email" placeholder="seu@email.com" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:border-brand-accent transition-colors">
+       </div>
+       <div>
+        <label for="message" class="block text-sm font-medium text-white/70 mb-1">Mensagem</label> <textarea id="message" rows="4" placeholder="Sua mensagem..." class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-white placeholder-white/30 focus:outline-none focus:border-brand-accent transition-colors resize-none"></textarea>
+       </div><button type="submit" class="w-full bg-brand-accent text-white py-4 rounded-xl font-semibold btn-glow">Enviar Mensagem</button>
+       <p id="form-success" class="hidden text-brand-accent text-center text-sm font-medium">✓ Mensagem enviada com sucesso!</p>
+      </form>
+     </div>
+    </div>
+   </section><!-- CTA Final -->
+   <section class="py-20 md:py-32 bg-brand-dark relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+     <div class="absolute top-10 left-1/2 w-96 h-96 bg-brand-accent rounded-full blur-[150px]"></div>
+    </div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+     <h2 id="cta-final" class="text-3xl md:text-5xl font-bold mb-6">Vista seu estilo com a Ypsilon Store.</h2>
+     <p class="text-white/60 text-lg mb-10">Encontre as melhores peças para o seu guarda-roupa. Qualidade, estilo e os melhores preços.</p><a href="#contato" class="bg-brand-accent text-white px-10 py-5 rounded-full font-semibold text-lg btn-glow inline-flex items-center gap-3"> Entrar em Contato <i data-lucide="arrow-right" class="w-5 h-5"></i> </a>
+    </div>
+   </section>
+  </main><!-- Footer -->
+  <footer class="bg-brand-darker border-t border-white/5 py-12">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+     <div>
+      <p class="text-xl font-bold"><img class="Logo" src="./images/imagem_2026-05-23_182446624-removebg-preview.png" alt="">
+      <p class="text-white/40 text-sm mt-1">Moda Masculina &amp; Camisas de Futebol</p>
+     </div>
+     <div class="flex gap-4">
+      <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-accent/20 transition-colors"><i data-lucide="instagram" class="w-5 h-5 text-white/70"></i></a> <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-accent/20 transition-colors"><i data-lucide="facebook" class="w-5 h-5 text-white/70"></i></a> <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-accent/20 transition-colors"><i data-lucide="twitter" class="w-5 h-5 text-white/70"></i></a> <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-accent/20 transition-colors"><i data-lucide="message-circle" class="w-5 h-5 text-white/70"></i></a>
+     </div>
+    </div>
+    <div class="border-t border-white/5 mt-8 pt-8 text-center">
+     <p class="text-white/30 text-sm">©Seu desenvolvedor web. Todos os direitos reservados.</p>
+    </div>
+   </div>
+  </footer>
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+    });
+    // Form handling
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => document.getElementById('form-success').classList.add('hidden'), 3000);
+    });
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+  document.getElementById('mobile-menu').classList.toggle('hidden');
+});
+
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+    });
+    });
+
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    document.getElementById('form-success')
+        .classList.remove('hidden');
+
+    e.target.reset();
+
+    setTimeout(() => {
+        document.getElementById('form-success')
+        .classList.add('hidden');
+    }, 3000);
+    });
+    lucide.createIcons();
+  </script>
+
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a00718c28f3d181b',t:'MTc3OTU3MTE0NA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+</body>
+</html>
